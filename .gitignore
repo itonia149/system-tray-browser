@@ -21,6 +21,7 @@ pip-wheel-metadata/
 *.src.tar.*
 packaging/arch/pkg/
 packaging/arch/src/
+packaging/arch/system-tray-browser/
 
 # Test, lint, type-check, and coverage caches
 .coverage
