@@ -41,6 +41,14 @@ htmlcov/
 .DS_Store
 Thumbs.db
 
+# Local planning and agent state
+.agents/
+.codex/
+plan.md
+plans/
+*.scratch.md
+*.notes.md
+
 # Local logs and crash dumps
 *.log
 *.stackdump

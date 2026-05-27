@@ -9,15 +9,18 @@ APP_NAME = "System Tray Browser"
 APP_ICON_NAME = "system-tray-browser"
 
 DEFAULT_HOME_URL = "https://www.google.com/"
-DEFAULT_POPUP_SIZE = QSize(420, 760)
+DEFAULT_SEARCH_URL = "https://www.google.com/search?q={query}"
+DEFAULT_POPUP_SIZE = QSize(500, 860)
 MIN_POPUP_SIZE = QSize(320, 480)
 SCREEN_MARGIN = 12
 PROFILE_NAME = "system-tray-browser"
 
-MOBILE_USER_AGENT = (
-    "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 "
-    "(KHTML, like Gecko) Chrome/125.0.0.0 Mobile Safari/537.36"
-)
+
+def browser_user_agent(chromium_version: str) -> str:
+    return (
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+        f"(KHTML, like Gecko) Chrome/{chromium_version} Safari/537.36"
+    )
 
 
 def _standard_path(location: QStandardPaths.StandardLocation, fallback: Path) -> Path:

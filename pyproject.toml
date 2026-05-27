@@ -9,11 +9,12 @@ description = "A KDE-friendly system tray popup browser."
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
+    "adblock>=0.6.0",
     "PySide6>=6.6",
 ]
 
 [project.scripts]
-system-tray-browser = "system_tray_browser.app:main"
+system-tray-browser = "system_tray_browser.launcher:main"
 
 [tool.setuptools]
 packages = ["system_tray_browser"]
