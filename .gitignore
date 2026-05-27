@@ -15,6 +15,12 @@ dist/
 *.egg-info/
 *.egg
 pip-wheel-metadata/
+*.pkg.tar
+*.pkg.tar.*
+*.src.tar
+*.src.tar.*
+packaging/arch/pkg/
+packaging/arch/src/
 
 # Test, lint, type-check, and coverage caches
 .coverage
