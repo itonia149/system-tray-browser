@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=System Tray Browser
+Comment=Open a mobile-sized browser popup from the system tray
+Exec=system-tray-browser
+Icon=system-tray-browser
+Terminal=false
+Categories=Network;WebBrowser;
+StartupNotify=false
